@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search / X</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+
+<body class="bg-black text-white font-[Inter]">
+    <div class="flex container mx-auto my-4">
+
+        <!-- LEFT SIDEBAR -->
+        <div class="w-[10%] fixed left-3 h-screen flex flex-col items-start px-28 py-1 space-y-6">
+
+            <div class="logo group relative cursor-pointer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="w-8 fill-white cursor-pointer hover:brightness-75 transition"><g><path d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z"/></g></svg>
+            </div>
+
+            <!-- Icons -->
+              <ul class="flex flex-col space-y-4 text-xl">
+                  <li class="group relative cursor-pointer">
+                      <span onclick="window.location.href='index.html'" class="w-12 h-12 material-symbols-outlined text-3xl text-white hover:bg-gray-800 hover:rounded-full">home</span>
+                      <span class="absolute left-12 top-1/2 -translate-y-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition whitespace-nowrap">Home</span>
+                  </li>
+
+                  <!-- Search -->
+                  <li class="group relative cursor-pointer">
+                      <span onclick="window.location.href='search.html'" class="w-12 h-12 material-symbols-outlined text-3xl text-white hover:bg-gray-800 hover:rounded-full">search</span>
+                      <span class="absolute left-12 top-1/2 -translate-y-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition whitespace-nowrap">Explore</span>
+                  </li>
+
+                  <!-- Notifications -->
+                  <li class="group relative cursor-pointer">
+                      <span onclick="window.location.href='notification.html'" class="w-12 h-12 material-symbols-outlined text-3xl text-white hover:bg-gray-800 hover:rounded-full">notifications</span>
+                      <span class="absolute left-12 top-1/2 -translate-y-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition whitespace-nowrap">Notifications</span>
+                  </li>     
+
+                  <li class="group relative cursor-pointer">
+                      <span class="w-12 h-12 material-symbols-outlined text-3xl text-white hover:bg-gray-800 hover:cursor-pointer hover:rounded-full">mail</span>
+                      <span class="absolute left-12 top-1/2 -translate-y-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition whitespace-nowrap">Messages</span>
+                  </li>
+
+                  <li class="group relative cursor-pointer">
+                      <span class="w-12 h-12 material-symbols-outlined text-3xl text-white hover:bg-gray-800 hover:cursor-pointer hover:rounded-full">psychology_alt</span>
+                      <span class="absolute left-12 top-1/2 -translate-y-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition whitespace-nowrap">Grok</span>
+                  </li>
+
+                  <li class="group relative cursor-pointer">
+                      <span class="w-12 h-12 material-symbols-outlined text-3xl text-white hover:bg-gray-800 hover:cursor-pointer hover:rounded-full">account_circle</span>
+                      <span class="absolute left-12 top-1/2 -translate-y-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition whitespace-nowrap">Profile</span>
+                  </li>
+
+                  <li class="group relative cursor-pointer">
+                      <span class="w-12 h-12 material-symbols-outlined text-3xl text-white hover:bg-gray-800 hover:cursor-pointer hover:rounded-full">pending</span>
+                      <span class="bg-gray-900 text-white text-xs rounded-md opacity-0 group-hover:opacity-100">More</span>
+                  </li>
+            </ul>
+
+            <!-- Account -->
+            <div class="flex items-center space-x-2 group relative cursor-pointer right-1">
+                <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pexels.com%2Fsearch%2Fprofile%2520picture%2F&psig=AOvVaw27jISOYDs3ISAnosSHthWX&ust=1760704257174000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCLjkreDcqJADFQAAAAAdAAAAABAE" 
+                alt="" 
+                class="w-10 h-10 rounded-full mt-[40%]">
+                <span class="absolute left-12 top-1/2 -translate-y-1/2 bg-gray-900 text-white text-xs px-2 py-1 rounded-md opacity-0 group-hover:opacity-100 transition whitespace-nowrap">Account</span>
+
+            </div>
+
+        </div>
+
+        <!-- MAIN FEED -->
+        <div class="w-[60%] ml-[6%] border-x border-b border-gray-700">
+            <!-- Search -->
+            <div class="search-and-Setting  w-[80%] cursor-pointer">
+                <div class="mt-2 mb-4 w-[110%]">
+                    <input type="text" placeholder="Search" class="w-full bg-gray-900 border-[1] rounded-full py-3 px-5 text-gray-200 focus:outline-none">
+                </div>
+
+                <div class="setting w-[20%] cursor-pointer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="w-1 r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-z80fyv r-19wmn03" style="color: rgb(239, 243, 244);"><g><path d="M10.54 1.75h2.92l1.57 2.36c.11.17.32.25.53.21l2.53-.59 2.17 2.17-.58 2.54c-.05.2.04.41.21.53l2.36 1.57v2.92l-2.36 1.57c-.17.12-.26.33-.21.53l.58 2.54-2.17 2.17-2.53-.59c-.21-.04-.42.04-.53.21l-1.57 2.36h-2.92l-1.58-2.36c-.11-.17-.32-.25-.52-.21l-2.54.59-2.17-2.17.58-2.54c.05-.2-.03-.41-.21-.53l-2.35-1.57v-2.92L4.1 8.97c.18-.12.26-.33.21-.53L3.73 5.9 5.9 3.73l2.54.59c.2.04.41-.04.52-.21l1.58-2.36zm1.07 2l-.98 1.47C10.05 6.08 9 6.5 7.99 6.27l-1.46-.34-.6.6.33 1.46c.24 1.01-.18 2.07-1.05 2.64l-1.46.98v.78l1.46.98c.87.57 1.29 1.63 1.05 2.64l-.33 1.46.6.6 1.46-.34c1.01-.23 2.06.19 2.64 1.05l.98 1.47h.78l.97-1.47c.58-.86 1.63-1.28 2.65-1.05l1.45.34.61-.6-.34-1.46c-.23-1.01.18-2.07 1.05-2.64l1.47-.98v-.78l-1.47-.98c-.87-.57-1.28-1.63-1.05-2.64l.34-1.46-.61-.6-1.45.34c-1.02.23-2.07-.19-2.65-1.05l-.97-1.47h-.78zM12 10.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5c.82 0 1.5-.67 1.5-1.5s-.68-1.5-1.5-1.5zM8.5 12c0-1.93 1.56-3.5 3.5-3.5 1.93 0 3.5 1.57 3.5 3.5s-1.57 3.5-3.5 3.5c-1.94 0-3.5-1.57-3.5-3.5z"></path></g></svg>
+                </div>
+            </div>
+
+            <!-- Header Buttons -->
+            <div class="sticky bg-black z-20 cursor-pointer">
+                <div class="flex justify-around text-gray-500 border-b border-gray-700 -mt-3">
+                    <button class="w-[200px] py-3 text-center font-semibold text-white border-b-4 border-blue-500">For you</button>
+                    <button class="w-[200px] py-3 text-center font-semibold hover:bg-gray-900 rounded-lg">Trending</button>
+                    <button class="w-[200px] py-3 text-center font-semibold hover:bg-gray-900 rounded-lg">News</button>
+                    <button class="w-[200px] py-3 text-center font-semibold hover:bg-gray-900 rounded-lg">Sports</button>
+                    <button class="w-[200px] py-3 text-center font-semibold hover:bg-gray-900 rounded-lg">Entertainment</button>
+
+                </div>
+            </div>
+
+            <!-- Today’s News -->
+            <div class="rounded-2xl mb-1 p-4 cursor-pointer">
+                <h1 class="text-3xl font-extrabold mb-3">Today's News</h1>
+                <div class="space-y-5">
+                  <div><p class="text-xl font-semibold">Middle East X Users Share Quranic Verses in Morning Trend</p><span class="text-sm text-[#71767B]">2 days ago · Others · 50k posts</span></div>
+                  <div><p class="text-xl font-semibold">Pakistan Launches PRSC-HS1 Hyperspectral Satellite from China</p><span class="text-sm text-[#71767B]">1 day ago · News · 8.6k posts</span></div>
+                  <div><p class="text-xl font-semibold">Rafah Explosion Kills Two Israeli Soldiers, Airstrikes Kill 44 Palestinians in Ceasefire Breach</p><span class="text-sm text-[#71767B]">Trending · 45K News · 42k posts</span></div>
+                </div>
+            </div>
+
+            <!-- POST 1 -->
+            <div class="border-b border-gray-700 p-4 hover:bg-[#0a0a0a] transition cursor-pointer">
+                <div class="flex gap-3">
+                <img src="https://www.bing.com/th/id/OIP.p_yVJpMf6hUETy-glD0MQQHaLG?w=187&h=211&c=8&rs=1&qlt=90&o=6&cb=12&dpr=1.5&pid=3.1&rm=2" class="w-12 h-12 rounded-full" alt="">
+                    <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="font-bold">PTI</h1>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" class="w-5 h-5" alt="verified">
+                        <span class="text-gray-500">@PTIofficial · 2h</span>
+                    </div>
+                    <p dir="rtl" class="text-xl my-2 leading-relaxed">
+                    چیئرمین عمران خان کی قیادت میں تحریک انصاف عوام کے حقوق کیلئے پرعزم ہے۔ قوم اپنے لیڈر کے ساتھ کھڑی ہے 🇵🇰 #PakistanZindabad
+                    </p>
+                    <img src="https://th.bing.com/th/id/OIP.vwmju_b53BwUwcCmEXvbVQHaEK?w=307&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" class="rounded-2xl border border-gray-700 mt-3" alt="">
+                    <div class="flex justify-between mt-3 text-gray-500">
+                        <span class="material-symbols-outlined text-[22px] hover:text-[#1D9BF0] cursor-pointer">chat_bubble</span>
+                        <span class="material-symbols-outlined text-[22px] hover:text-[#00ba7c] cursor-pointer">autorenew</span>
+                        <span class="material-symbols-outlined text-[22px] hover:text-[#f91880] cursor-pointer">favorite</span>
+                        <span class="material-symbols-outlined text-[22px] hover:text-[#1D9BF0] cursor-pointer">bar_chart</span>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- POST 2 -->
+            <div class="border-b border-gray-700 p-4 hover:bg-[#0a0a0a] transition cursor-pointer">
+                <div class="flex gap-3">
+                <img src="https://www.bing.com/th/id/OIP.p_yVJpMf6hUETy-glD0MQQHaLG?w=187&h=211&c=8&rs=1&qlt=90&o=6&cb=12&dpr=1.5&pid=3.1&rm=2" class="w-12 h-12 rounded-full" alt="">
+                    <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="font-bold">ARY News</h1>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" class="w-5 h-5" alt="verified">
+                        <span class="text-gray-500">@ARYNEWSOFFICIAL · 4h</span>
+                    </div>
+                    <p dir="rtl" class="text-xl my-2 leading-relaxed">
+                    لاہور میں شدید بارش کے بعد نشیبی علاقے زیرِ آب آگئے، ریسکیو ٹیمیں مصروفِ عمل۔ ☔ #LahoreRain
+                    </p>
+                    <img src="https://th.bing.com/th/id/OIP.y3OSiUUk-CSTPTHtvuntgQHaEK?w=310&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" class="rounded-2xl border border-gray-700 mt-3" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- POST 3 -->
+            <div class="border-b border-gray-700 p-4 hover:bg-[#0a0a0a] transition cursor-pointer">
+                <div class="flex gap-3">
+                <img src="https://www.bing.com/th/id/OIP.p_yVJpMf6hUETy-glD0MQQHaLG?w=187&h=211&c=8&rs=1&qlt=90&o=6&cb=12&dpr=1.5&pid=3.1&rm=2" class="w-12 h-12 rounded-full" alt="">
+                <div>
+                    <div class="flex items-center gap-2">
+                    <h1 class="font-bold">Geo News</h1>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" class="w-5 h-5" alt="verified">
+                    <span class="text-gray-500">@geonews_urdu · 6h</span>
+                    </div>
+                    <p dir="rtl" class="text-xl my-2 leading-relaxed">
+                    وزیراعظم کا قوم سے خطاب — “ملک کو ترقی کی راہ پر گامزن کرنے کے لیے ہم سب کو متحد ہونا ہوگا۔” 🇵🇰
+                    </p>
+                    <img src="https://th.bing.com/th/id/OIP.m-l5SPOzySS1YW6V5AIwXAHaEK?w=325&h=182&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" class="rounded-2xl border border-gray-700 mt-3" alt="">
+                </div>
+                </div>
+            </div>
+            <!-- POST 4 -->
+            <div class="border-b border-gray-700 p-4 hover:bg-[#0a0a0a] transition cursor-pointer">
+                    <div class="flex gap-3">
+                    <img src="https://www.bing.com/th/id/OIP.p_yVJpMf6hUETy-glD0MQQHaLG?w=187&h=211&c=8&rs=1&qlt=90&o=6&cb=12&dpr=1.5&pid=3.1&rm=2" class="w-12 h-12 rounded-full" alt="">
+                        <div>
+                            <div class="flex items-center gap-2">
+                            <h1 class="font-bold">PTI</h1>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" class="w-5 h-5" alt="verified">
+                            <span class="text-gray-500">@PTIofficial · 2h</span>
+                            </div>
+                            <p dir="rtl" class="text-xl my-2 leading-relaxed">
+                            چیئرمین عمران خان کی قیادت میں تحریک انصاف عوام کے حقوق کیلئے پرعزم ہے۔ قوم اپنے لیڈر کے ساتھ کھڑی ہے 🇵🇰 #PakistanZindabad
+                            </p>
+                            <img src="https://th.bing.com/th/id/OIP.vwmju_b53BwUwcCmEXvbVQHaEK?w=307&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" class="rounded-2xl border border-gray-700 mt-3" alt="">
+                            <div class="flex justify-between mt-3 text-gray-500">
+                            <span class="material-symbols-outlined text-[22px] hover:text-[#1D9BF0] cursor-pointer">chat_bubble</span>
+                            <span class="material-symbols-outlined text-[22px] hover:text-[#00ba7c] cursor-pointer">autorenew</span>
+                            <span class="material-symbols-outlined text-[22px] hover:text-[#f91880] cursor-pointer">favorite</span>
+                            <span class="material-symbols-outlined text-[22px] hover:text-[#1D9BF0] cursor-pointer">bar_chart</span>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+
+            <!-- POST 5 -->
+            <div class="border-b border-gray-700 p-4 hover:bg-[#0a0a0a] transition cursor-pointer">
+                    <div class="flex gap-3">
+                    <img src="https://www.bing.com/th/id/OIP.p_yVJpMf6hUETy-glD0MQQHaLG?w=187&h=211&c=8&rs=1&qlt=90&o=6&cb=12&dpr=1.5&pid=3.1&rm=2" class="w-12 h-12 rounded-full" alt="">
+                        <div>
+                            <div class="flex items-center gap-2">
+                            <h1 class="font-bold">ARY News</h1>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" class="w-5 h-5" alt="verified">
+                            <span class="text-gray-500">@ARYNEWSOFFICIAL · 4h</span>
+                            </div>
+                            <p dir="rtl" class="text-xl my-2 leading-relaxed">
+                            لاہور میں شدید بارش کے بعد نشیبی علاقے زیرِ آب آگئے، ریسکیو ٹیمیں مصروفِ عمل۔ ☔ #LahoreRain
+                            </p>
+                            <img src="https://th.bing.com/th/id/OIP.y3OSiUUk-CSTPTHtvuntgQHaEK?w=310&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" class="rounded-2xl border border-gray-700 mt-3" alt="">
+                        </div>
+                    </div>
+            </div>
+
+            <!-- POST 6 -->
+            <div class="border-b border-gray-700 p-4 hover:bg-[#0a0a0a] transition cursor-pointer">
+                    <div class="flex gap-3">
+                    <img src="https://www.bing.com/th/id/OIP.p_yVJpMf6hUETy-glD0MQQHaLG?w=187&h=211&c=8&rs=1&qlt=90&o=6&cb=12&dpr=1.5&pid=3.1&rm=2" class="w-12 h-12 rounded-full" alt="">
+                    <div>
+                        <div class="flex items-center gap-2">
+                        <h1 class="font-bold">Geo News</h1>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" class="w-5 h-5" alt="verified">
+                        <span class="text-gray-500">@geonews_urdu · 6h</span>
+                        </div>
+                        <p dir="rtl" class="text-xl my-2 leading-relaxed">
+                        وزیراعظم کا قوم سے خطاب — “ملک کو ترقی کی راہ پر گامزن کرنے کے لیے ہم سب کو متحد ہونا ہوگا۔” 🇵🇰
+                        </p>
+                        <img src="https://th.bing.com/th/id/OIP.m-l5SPOzySS1YW6V5AIwXAHaEK?w=325&h=182&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" class="rounded-2xl border border-gray-700 mt-3" alt="">
+                    </div>
+                    </div>
+            </div>
+
+            <!-- POST 7 -->
+            <div class="border-b border-gray-700 p-4 hover:bg-[#0a0a0a] transition cursor-pointer">
+                    <div class="flex gap-3">
+                    <img src="https://www.bing.com/th/id/OIP.p_yVJpMf6hUETy-glD0MQQHaLG?w=187&h=211&c=8&rs=1&qlt=90&o=6&cb=12&dpr=1.5&pid=3.1&rm=2" class="w-12 h-12 rounded-full" alt="">
+                        <div>
+                            <div class="flex items-center gap-2">
+                            <h1 class="font-bold">PTI</h1>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" class="w-5 h-5" alt="verified">
+                            <span class="text-gray-500">@PTIofficial · 2h</span>
+                            </div>
+                            <p dir="rtl" class="text-xl my-2 leading-relaxed">
+                            چیئرمین عمران خان کی قیادت میں تحریک انصاف عوام کے حقوق کیلئے پرعزم ہے۔ قوم اپنے لیڈر کے ساتھ کھڑی ہے 🇵🇰 #PakistanZindabad
+                            </p>
+                            <img src="https://th.bing.com/th/id/OIP.vwmju_b53BwUwcCmEXvbVQHaEK?w=307&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" class="rounded-2xl border border-gray-700 mt-3" alt="">
+                            <div class="flex justify-between mt-3 text-gray-500">
+                            <span class="material-symbols-outlined text-[22px] hover:text-[#1D9BF0] cursor-pointer">chat_bubble</span>
+                            <span class="material-symbols-outlined text-[22px] hover:text-[#00ba7c] cursor-pointer">autorenew</span>
+                            <span class="material-symbols-outlined text-[22px] hover:text-[#f91880] cursor-pointer">favorite</span>
+                            <span class="material-symbols-outlined text-[22px] hover:text-[#1D9BF0] cursor-pointer">bar_chart</span>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+
+            <!-- POST 8 -->
+            <div class="border-b border-gray-700 p-4 hover:bg-[#0a0a0a] transition cursor-pointer">
+                    <div class="flex gap-3">
+                    <img src="https://www.bing.com/th/id/OIP.p_yVJpMf6hUETy-glD0MQQHaLG?w=187&h=211&c=8&rs=1&qlt=90&o=6&cb=12&dpr=1.5&pid=3.1&rm=2" class="w-12 h-12 rounded-full" alt="">
+                        <div>
+                            <div class="flex items-center gap-2">
+                            <h1 class="font-bold">ARY News</h1>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" class="w-5 h-5" alt="verified">
+                            <span class="text-gray-500">@ARYNEWSOFFICIAL · 4h</span>
+                            </div>
+                            <p dir="rtl" class="text-xl my-2 leading-relaxed">
+                            لاہور میں شدید بارش کے بعد نشیبی علاقے زیرِ آب آگئے، ریسکیو ٹیمیں مصروفِ عمل۔ ☔ #LahoreRain
+                            </p>
+                            <img src="https://th.bing.com/th/id/OIP.y3OSiUUk-CSTPTHtvuntgQHaEK?w=310&h=180&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" class="rounded-2xl border border-gray-700 mt-3" alt="">
+                        </div>
+                    </div>
+            </div>
+
+            <!-- POST 9 -->
+            <div class="border-b border-gray-700 p-4 hover:bg-[#0a0a0a] transition cursor-pointer">
+                    <div class="flex gap-3">
+                        <img src="https://www.bing.com/th/id/OIP.p_yVJpMf6hUETy-glD0MQQHaLG?w=187&h=211&c=8&rs=1&qlt=90&o=6&cb=12&dpr=1.5&pid=3.1&rm=2" class="w-12 h-12 rounded-full" alt="">
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <h1 class="font-bold">Geo News</h1>
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" class="w-5 h-5" alt="verified">
+                                <span class="text-gray-500">@geonews_urdu · 6h</span>
+                            </div>
+                            <p dir="rtl" class="text-xl my-2 leading-relaxed">
+                            وزیراعظم کا قوم سے خطاب — “ملک کو ترقی کی راہ پر گامزن کرنے کے لیے ہم سب کو متحد ہونا ہوگا۔” 🇵🇰
+                            </p>
+                            <img src="https://th.bing.com/th/id/OIP.m-l5SPOzySS1YW6V5AIwXAHaEK?w=325&h=182&c=7&r=0&o=7&cb=12&dpr=1.5&pid=1.7&rm=3" class="rounded-2xl border border-gray-700 mt-3" alt="">
+                        </div>
+                    </div>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDEBAR -->
+        <div class="third w-[30%] px-6 sticky top-1 h-auto">
+            <!-- Subscribe -->
+            <div class="bg-gray-900 rounded-2xl p-5 mb-5 w-[340px] cursor-pointer">
+                <h1 class="text-2xl font-bold mb-3">Subscribe to Premium</h1>
+                <p class="text-gray-300 mb-4 text-sm">Subscribe to unlock new features and if eligible, receive a share of revenue.</p>
+                <button class="bg-[#1D9BF0] hover:bg-[#1a8cd8] text-white font-bold px-4 py-2 rounded-full text-sm">Subscribe</button>
+            </div>
+
+            <!-- Today’s News -->
+            <div class="bg-gray-900 rounded-2xl mb-5 p-4 w-[340px] cursor-pointer">
+                <h1 class="text-2xl font-extrabold mb-3">Today's News</h1>
+                <div class="space-y-3">
+                <div><p class="font-semibold">TLP March Ends in Clashes, 5 Killed</p><span class="text-sm text-[#71767B]">2 days ago · News</span></div>
+                <div><p class="font-semibold">Pakistan Crushes SA by 93 Runs</p><span class="text-sm text-[#71767B]">1 day ago · Sports</span></div>
+                <div><p class="font-semibold">#Protest in Muridke</p><span class="text-sm text-[#71767B]">Trending · 45K posts</span></div>
+                </div>
+            </div>
+
+            <!-- What's Happening -->
+            <div class="bg-gray-900 rounded-2xl p-4 mb-6 w-[340px] cursor-pointer">
+                <h1 class="text-2xl font-extrabold mb-3">What's Happening</h1>
+                <div class="space-y-3">
+                <div><p class="text-sm text-gray-400">Trending in Pakistan</p><p class="font-bold text-lg">#PAKvENG</p><p class="text-sm text-[#71767B]">33.5K posts</p></div>
+                <div><p class="text-sm text-gray-400">Trending in Pakistan</p><p class="font-bold text-lg">#قومی_پرچم_کیوں_ہٹایا</p><p class="text-sm text-[#71767B]">45.2K posts</p></div>
+                <div><p class="text-sm text-gray-400">Trending</p><p class="font-bold text-lg">#Malti</p><p class="text-sm text-[#71767B]">23.4K posts</p></div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <nav class="footer flex flex-wrap justify-center gap-x-2 text-[13px] text-[#71767B] w-[340px]">
+                <a href="https://x.com/tos" class="hover:underline">Terms of Service</a>|
+                <a href="https://x.com/privacy" class="hover:underline">Privacy Policy</a>|
+                <a href="https://support.x.com/articles/20170514" class="hover:underline">Cookie Policy</a>|
+                <a href="https://help.x.com/resources/accessibility" class="hover:underline">Accessibility</a>|
+                <a href="#" class="hover:underline">Ads Info</a>|
+                <a href="#" class="hover:underline">More…</a>|
+                <span>© 2025 X Corp.</span>
+            </nav>
+        </div>
+    </div>
+
+</body>
+</html>
